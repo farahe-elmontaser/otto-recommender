@@ -1,4 +1,7 @@
 # OTTO – Multi-Objective Recommender System
+
+ 🎥 **Vidéo de présentation** : [Regarder sur Google Drive](https://drive.google.com/file/d/1TlXlYQq90L_q49nQjV5IZGqnAqNu6fB0/view?usp=sharing)
+
  
 Solution à la compétition Kaggle [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system).
  
